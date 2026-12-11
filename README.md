@@ -1,8 +1,13 @@
 # Corolla Launcher 0.8.0
 
+TO DOWNLOAD DIRECTLY THE APK FILE, go to RELEASE section. Download on an USB key and plug it to your Android autoradio. Using the files manager, open and install the app. 
+Toyota logo had to be removed to avoid any copyright infringement. 
+
 Android launcher for the Ainavi V5. The wide dashboard is in English and follows the original Corolla sketch. The dashboard renders locally and works offline. This independent project is unaffiliated with Toyota, Ainavi or Google.
 
 ## At a glance
+
+"Since I was not happy with the Ainavi user interface, I vibe-coded a launcher app that will replace the current one.".
 
 - Read-only CAN-derived telemetry through the Ainavi vehicle-data service on compatible firmware.
 - Optional Bluetooth OBD-II and GPS speed fallback.
